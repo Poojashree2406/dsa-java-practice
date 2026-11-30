@@ -175,6 +175,7 @@ My commits include:
 | [0229-majority-element-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0229-majority-element-ii) |
 | [0312-burst-balloons](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0312-burst-balloons) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
+| [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -265,6 +266,7 @@ My commits include:
 | [0229-majority-element-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0264-ugly-number-ii) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3934-smallest-unique-subarray](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3934-smallest-unique-subarray) |
@@ -343,6 +345,7 @@ My commits include:
 | ------- |
 | [0146-lru-cache](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0146-lru-cache) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
 |  |
 | ------- |
