@@ -192,6 +192,7 @@ My commits include:
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0125-valid-palindrome](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0143-reorder-list) |
 | [0165-compare-version-numbers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0165-compare-version-numbers) |
@@ -215,6 +216,7 @@ My commits include:
 | [0044-wildcard-matching](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0044-wildcard-matching) |
 | [0093-restore-ip-addresses](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0097-interleaving-string) |
+| [0125-valid-palindrome](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0165-compare-version-numbers) |
