@@ -176,6 +176,7 @@ My commits include:
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0213-house-robber-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0229-majority-element-ii) |
@@ -208,6 +209,7 @@ My commits include:
 | [0085-maximal-rectangle](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 ## Simulation
 |  |
@@ -379,6 +381,7 @@ My commits include:
 | [0130-surrounded-regions](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -389,6 +392,7 @@ My commits include:
 | [0130-surrounded-regions](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 ## Sorting
 |  |
@@ -435,6 +439,7 @@ My commits include:
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0200-number-of-islands) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 ## Binary Indexed Tree
