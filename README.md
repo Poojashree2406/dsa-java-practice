@@ -185,6 +185,7 @@ My commits include:
 | [0312-burst-balloons](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0312-burst-balloons) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
+| [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -437,6 +438,7 @@ My commits include:
 | ------- |
 | [0133-clone-graph](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0133-clone-graph) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -474,6 +476,7 @@ My commits include:
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0264-ugly-number-ii) |
+| [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
 ## Counting
 |  |
 | ------- |
@@ -522,4 +525,12 @@ My commits include:
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Shortest Path
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
