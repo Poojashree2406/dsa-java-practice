@@ -187,6 +187,7 @@ My commits include:
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
+| [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -324,6 +325,7 @@ My commits include:
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0179-largest-number) |
+| [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -413,6 +415,7 @@ My commits include:
 | [0220-contains-duplicate-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
+| [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3886-sum-of-sortable-integers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3886-sum-of-sortable-integers) |
