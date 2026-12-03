@@ -183,6 +183,7 @@ My commits include:
 | [0229-majority-element-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
 | [0312-burst-balloons](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0312-burst-balloons) |
+| [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
@@ -213,6 +214,7 @@ My commits include:
 | [0130-surrounded-regions](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0200-number-of-islands) |
+| [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 ## Simulation
 |  |
@@ -273,6 +275,7 @@ My commits include:
 | [0093-restore-ip-addresses](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0131-palindrome-partitioning) |
+| [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
 ## Hash Table
 |  |
 | ------- |
@@ -330,6 +333,7 @@ My commits include:
 | ------- |
 | [0089-gray-code](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0089-gray-code) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
+| [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
@@ -533,4 +537,8 @@ My commits include:
 |  |
 | ------- |
 | [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
