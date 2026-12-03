@@ -332,6 +332,7 @@ My commits include:
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0089-gray-code) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
 | [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
