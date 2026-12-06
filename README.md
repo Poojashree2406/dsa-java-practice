@@ -187,6 +187,7 @@ My commits include:
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -395,6 +396,7 @@ My commits include:
 | [0200-number-of-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0200-number-of-islands) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
@@ -447,6 +449,7 @@ My commits include:
 | [0133-clone-graph](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0133-clone-graph) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2097-valid-arrangement-of-pairs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -545,4 +548,16 @@ My commits include:
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
