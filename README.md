@@ -235,6 +235,7 @@ My commits include:
 | [0151-reverse-words-in-a-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0165-compare-version-numbers) |
 | [0179-largest-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0179-largest-number) |
+| [0394-decode-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0402-remove-k-digits) |
 | [0856-score-of-parentheses](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0856-score-of-parentheses) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -247,6 +248,7 @@ My commits include:
 | [0085-maximal-rectangle](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0394-decode-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0402-remove-k-digits) |
 | [0856-score-of-parentheses](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0856-score-of-parentheses) |
 ## Bracket Sequences
@@ -322,6 +324,7 @@ My commits include:
 | ------- |
 | [0044-wildcard-matching](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0044-wildcard-matching) |
 | [0143-reorder-list](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0143-reorder-list) |
+| [0394-decode-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0394-decode-string) |
 ## Greedy
 |  |
 | ------- |
