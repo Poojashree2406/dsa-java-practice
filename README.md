@@ -237,6 +237,7 @@ My commits include:
 | [0179-largest-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0179-largest-number) |
 | [0394-decode-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0402-remove-k-digits) |
+| [0420-strong-password-checker](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0420-strong-password-checker) |
 | [0856-score-of-parentheses](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0856-score-of-parentheses) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -333,6 +334,7 @@ My commits include:
 | [0134-gas-station](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0179-largest-number) |
 | [0402-remove-k-digits](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0402-remove-k-digits) |
+| [0420-strong-password-checker](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0420-strong-password-checker) |
 | [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 ## Monotonic Stack
 |  |
@@ -495,6 +497,7 @@ My commits include:
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0264-ugly-number-ii) |
+| [0420-strong-password-checker](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0420-strong-password-checker) |
 | [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
 ## Counting
 |  |
