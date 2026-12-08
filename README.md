@@ -189,6 +189,7 @@ My commits include:
 | [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1514-path-with-maximum-probability](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1514-path-with-maximum-probability) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2256-minimum-average-difference) |
 | [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -571,4 +572,8 @@ My commits include:
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
