@@ -185,6 +185,7 @@ My commits include:
 | [0229-majority-element-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
 | [0312-burst-balloons](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0312-burst-balloons) |
+| [0561-array-partition](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0561-array-partition) |
 | [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -337,6 +338,7 @@ My commits include:
 | [0179-largest-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0179-largest-number) |
 | [0402-remove-k-digits](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0402-remove-k-digits) |
 | [0420-strong-password-checker](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0420-strong-password-checker) |
+| [0561-array-partition](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0561-array-partition) |
 | [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 ## Monotonic Stack
 |  |
@@ -429,6 +431,7 @@ My commits include:
 | [0220-contains-duplicate-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
+| [0561-array-partition](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0561-array-partition) |
 | [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -577,4 +580,8 @@ My commits include:
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2256-minimum-average-difference) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
