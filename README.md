@@ -124,6 +124,7 @@ My commits include:
 | [0595-big-countries](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0596-classes-with-at-least-5-students) |
 | [0601-human-traffic-of-stadium](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0601-human-traffic-of-stadium) |
+| [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0607-sales-person](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0607-sales-person) |
 | [0610-triangle-judgement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0610-triangle-judgement) |
 ## Math
