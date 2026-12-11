@@ -212,6 +212,7 @@ My commits include:
 | [0165-compare-version-numbers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0189-rotate-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3983-subsequence-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Matrix
 |  |
 | ------- |
@@ -246,6 +247,7 @@ My commits include:
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
