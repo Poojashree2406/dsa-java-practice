@@ -183,6 +183,7 @@ My commits include:
 | [0213-house-robber-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0213-house-robber-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0229-majority-element-ii) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
 | [0312-burst-balloons](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0312-burst-balloons) |
 | [0561-array-partition](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0561-array-partition) |
@@ -221,6 +222,7 @@ My commits include:
 | [0130-surrounded-regions](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0200-number-of-islands) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0980-unique-paths-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0980-unique-paths-iii) |
 | [1254-number-of-closed-islands](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1254-number-of-closed-islands) |
 ## Simulation
@@ -372,6 +374,7 @@ My commits include:
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0095-unique-binary-search-trees-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1201-ugly-number-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1201-ugly-number-iii) |
@@ -400,6 +403,7 @@ My commits include:
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
