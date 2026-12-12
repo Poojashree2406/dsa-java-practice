@@ -139,6 +139,7 @@ My commits include:
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0292-nim-game) |
 | [1201-ugly-number-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1201-ugly-number-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3886-sum-of-sortable-integers) |
 ## Brainteaser
@@ -197,6 +198,7 @@ My commits include:
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3886-sum-of-sortable-integers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3886-sum-of-sortable-integers) |
@@ -344,6 +346,7 @@ My commits include:
 | [0420-strong-password-checker](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0420-strong-password-checker) |
 | [0561-array-partition](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0561-array-partition) |
 | [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -441,6 +444,7 @@ My commits include:
 | [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3886-sum-of-sortable-integers) |
 ## Sliding Window
 |  |
