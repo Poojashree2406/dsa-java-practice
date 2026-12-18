@@ -197,6 +197,7 @@ My commits include:
 | [2256-minimum-average-difference](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2256-minimum-average-difference) |
 | [2706-buy-two-chocolates](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2706-buy-two-chocolates) |
 | [2747-count-zero-request-servers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2747-count-zero-request-servers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -285,6 +286,7 @@ My commits include:
 | [0264-ugly-number-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0264-ugly-number-ii) |
 | [0312-burst-balloons](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0312-burst-balloons) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Backtracking
 |  |
 | ------- |
@@ -591,8 +593,13 @@ My commits include:
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Counting Sort
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0561-array-partition) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
