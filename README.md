@@ -128,6 +128,7 @@ My commits include:
 | [0607-sales-person](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0607-sales-person) |
 | [0608-tree-node](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0608-tree-node) |
 | [0610-triangle-judgement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0610-triangle-judgement) |
+| [1045-customers-who-bought-all-products](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1045-customers-who-bought-all-products) |
 ## Math
 |  |
 | ------- |
