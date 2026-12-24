@@ -140,6 +140,7 @@ My commits include:
 | [0264-ugly-number-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -148,6 +149,7 @@ My commits include:
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
