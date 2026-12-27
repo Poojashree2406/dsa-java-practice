@@ -137,6 +137,7 @@ My commits include:
 | [0150-evaluate-reverse-polish-notation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0224-basic-calculator) |
 | [0264-ugly-number-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0292-nim-game) |
@@ -252,6 +253,7 @@ My commits include:
 | [0151-reverse-words-in-a-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0165-compare-version-numbers) |
 | [0179-largest-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0179-largest-number) |
+| [0224-basic-calculator](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0402-remove-k-digits) |
 | [0420-strong-password-checker](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0420-strong-password-checker) |
@@ -268,6 +270,7 @@ My commits include:
 | [0085-maximal-rectangle](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0402-remove-k-digits) |
 | [0856-score-of-parentheses](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0856-score-of-parentheses) |
@@ -346,6 +349,7 @@ My commits include:
 | ------- |
 | [0044-wildcard-matching](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0044-wildcard-matching) |
 | [0143-reorder-list](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0143-reorder-list) |
+| [0224-basic-calculator](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0394-decode-string) |
 ## Greedy
 |  |
