@@ -145,6 +145,7 @@ My commits include:
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -238,6 +239,7 @@ My commits include:
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0059-spiral-matrix-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -258,6 +260,7 @@ My commits include:
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Poojashree2406/dsa-java-practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
