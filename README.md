@@ -395,6 +395,7 @@ My commits include:
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0278-first-bad-version) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1201-ugly-number-iii](https://github.com/Poojashree2406/dsa-java-practice/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3934-smallest-unique-subarray) |
@@ -616,4 +617,8 @@ My commits include:
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Poojashree2406/dsa-java-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Poojashree2406/dsa-java-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
